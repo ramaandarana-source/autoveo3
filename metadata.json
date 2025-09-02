@@ -1,0 +1,5 @@
+{
+  "name": "Pangkalan Web",
+  "description": "Manajer bookmark pribadi Anda. Cukup masukkan URL dan biarkan AI yang mengatur sisanya. Semua data disimpan secara lokal di browser Anda.",
+  "requestFramePermissions": []
+}
